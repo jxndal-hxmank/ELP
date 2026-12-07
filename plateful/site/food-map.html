@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Food map · Plateful</title>
+<meta name="description" content="Surplus food meets need."><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a class="brand" href="index.html"><span class="dot"></span>Plateful</a>
+<button class="menu" aria-label="Menu" aria-expanded="false">Menu</button><nav><a href="index.html">Home</a><a href="approach.html">Approach</a><a href="food-map.html" aria-current=page>Food map</a><a href="farmer-corner.html">Farmer Corner</a><a href="eat-well.html">Eat well</a><a href="impact.html">Impact</a><a href="get-involved.html">Get involved</a></nav></header>
+<main><section class="phead"><div class="wrap"><h1>Food map: surplus meets need</h1><p>Listings from farms, shops and homes appear on a local map you can filter by source. These are sample listings for the demo.</p></div></section>
+<section class="wrap sec mapgrid"><div>
+<div class="filters" role="group" aria-label="Filter by source"><button class="f on" data-f="all">All</button>
+<button class="f" data-f="farm"><i class="k g"></i>Farm</button><button class="f" data-f="shop"><i class="k y"></i>Shop</button><button class="f" data-f="home"><i class="k t"></i>Home</button></div>
+<div class="map" id="map"><svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L400 140" stroke="#fff" stroke-width="7"/><path d="M130 0 L230 300" stroke="#fff" stroke-width="7"/><path d="M0 230 L400 200" stroke="#fff" stroke-width="4"/></svg></div>
+<p class="note" id="mapnote">Select a pin or a listing to see details.</p></div>
+<div><ul class="list" id="list"></ul>
+<form class="box" id="post"><h3>Post what you can share</h3>
+<label>Food<input name="food" required placeholder="e.g. 5 kg spinach"></label>
+<label>Source<select name="src"><option value="farm">Farm</option><option value="shop">Shop</option><option value="home">Home</option></select></label>
+<label>Pickup window<input name="when" required placeholder="e.g. Today 5 to 7 pm"></label>
+<button class="btn g" type="submit">Add to map</button></form></div></section></main>
+<footer><div class="wrap"><strong>Plateful</strong> · SDG 2 Zero Hunger<span>A student project. Figures are approximate, from UN FAO SOFI reports.</span></div></footer>
+<script src="app.js"></script></body></html>
